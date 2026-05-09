@@ -1,0 +1,1660 @@
+[
+  {
+    "id": "21faf306-0f25-4b47-aba5-4b22d4aab7d7",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "56522.462406",
+    "source": "market"
+  },
+  {
+    "id": "b982aacc-ca6d-42e5-890e-6ccb846c5c57",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "60021.438033",
+    "source": "market"
+  },
+  {
+    "id": "33a64a3c-4d53-4dc9-ab85-10cacf6e2b27",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "54264.056242",
+    "source": "market"
+  },
+  {
+    "id": "06bb0e4c-d0dc-4a8d-b26a-f9f95fbb9ca1",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "48283.139026",
+    "source": "market"
+  },
+  {
+    "id": "c0e89f40-cb48-48dc-9283-d06c55847b45",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "43527.020788",
+    "source": "market"
+  },
+  {
+    "id": "9fbc5342-3d65-4b24-9813-008c7308d132",
+    "security_id": "6703b636-5380-b904-688c-7015aab97e49",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "39227.456567",
+    "source": "market"
+  },
+  {
+    "id": "ff9001ec-b2a8-4e41-a0bc-c5252c7e3b24",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "55472.226042",
+    "source": "market"
+  },
+  {
+    "id": "b0888e2b-ef6d-4d99-86c3-e62fbf451aca",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "58606.608237",
+    "source": "market"
+  },
+  {
+    "id": "744de199-f3a3-46e1-8287-45cd80de76c9",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "59049.859834",
+    "source": "market"
+  },
+  {
+    "id": "5ff254c0-2654-41d9-bde8-699d861b4c88",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "64221.080046",
+    "source": "market"
+  },
+  {
+    "id": "e08361d6-95cb-4aaf-9e45-8ad62e897b97",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "68495.200093",
+    "source": "market"
+  },
+  {
+    "id": "a0cc5488-e424-457f-9e7b-ae6a8dfb5c16",
+    "security_id": "aa38d0a1-6ba2-5efe-311c-6eb62095eef6",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "74880.837791",
+    "source": "market"
+  },
+  {
+    "id": "51dd7f56-f651-4ea5-838a-8fd3bf5eb3df",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "4566.271806",
+    "source": "market"
+  },
+  {
+    "id": "de1d3084-e13a-4077-a0fc-0d9019f33b94",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "4217.819903",
+    "source": "market"
+  },
+  {
+    "id": "8fe3bf16-9cd9-485b-92ce-e0701484cbf4",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "4513.303045",
+    "source": "market"
+  },
+  {
+    "id": "9199a726-7c35-4149-86a7-63e4009d5e16",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "4423.776495",
+    "source": "market"
+  },
+  {
+    "id": "7492a22a-cdc5-480d-8e63-6b95cf5c9c58",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "4169.685144",
+    "source": "market"
+  },
+  {
+    "id": "1f6b5450-5548-406a-aaeb-c9f027068bd3",
+    "security_id": "91b0e1d9-9d92-62af-2c8d-0e44e71e43a6",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "3562.265458",
+    "source": "market"
+  },
+  {
+    "id": "3849f092-f6ee-4bfa-ad42-141fc102ecf8",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "54922.589229",
+    "source": "market"
+  },
+  {
+    "id": "3dfed850-0fcb-496f-a57f-352e5cb097d6",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "59715.727568",
+    "source": "market"
+  },
+  {
+    "id": "15aa19a6-069e-483c-bee6-6667d2a4319b",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "55957.027551",
+    "source": "market"
+  },
+  {
+    "id": "0217b61b-6890-4673-a508-4b2c784d2642",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "50386.996044",
+    "source": "market"
+  },
+  {
+    "id": "18c61e80-2817-40aa-9d4d-68ebad6a52b7",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "54328.960790",
+    "source": "market"
+  },
+  {
+    "id": "772309bb-0dc9-4997-a8d6-f3aceaeffca7",
+    "security_id": "49732d6c-4dca-bfb7-001a-9a8bd56f0350",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "55188.666165",
+    "source": "market"
+  },
+  {
+    "id": "59565c38-2672-4e6d-a565-ce39b4f35014",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "53542.418004",
+    "source": "market"
+  },
+  {
+    "id": "4f10d452-bbe6-430b-8c32-e6347a45f50a",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "61336.851575",
+    "source": "market"
+  },
+  {
+    "id": "4d5fc00e-34c3-46a4-9914-1aa11407bc9d",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "52703.395257",
+    "source": "market"
+  },
+  {
+    "id": "dac8da14-574b-47ce-a11f-0bb8e3cd6b70",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "55756.933861",
+    "source": "market"
+  },
+  {
+    "id": "7d07c564-22f4-4955-8d80-5a1d211e9a99",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "51485.686113",
+    "source": "market"
+  },
+  {
+    "id": "4101081e-70e2-41e3-9077-cc7050a5a8c9",
+    "security_id": "527eecfa-a79a-c9aa-9b4e-2c249479e1e6",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "56687.553334",
+    "source": "market"
+  },
+  {
+    "id": "8885700e-af71-40db-a6f1-2313202235ea",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2025-11-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "27310.659252",
+    "source": "market"
+  },
+  {
+    "id": "d31c4fca-3a2e-4cb0-97be-ca5c3b18ff9a",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2025-12-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "25734.700432",
+    "source": "market"
+  },
+  {
+    "id": "ad2186c2-eea9-4cc2-926d-ebb30decb47d",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2026-01-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "25050.307239",
+    "source": "market"
+  },
+  {
+    "id": "5c07cf87-6c51-4fdc-a07c-ac95cc7dc3aa",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2026-02-25",
+    "event_type": "market_close",
+    "valuation_per_unit": "26564.987102",
+    "source": "market"
+  },
+  {
+    "id": "da78995a-e68a-492a-b206-b62dcf39862e",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2026-03-27",
+    "event_type": "market_close",
+    "valuation_per_unit": "30055.466279",
+    "source": "market"
+  },
+  {
+    "id": "a0f2bf66-7033-427a-af88-d5ddce69bca5",
+    "security_id": "7922bac2-82dc-4c8e-36b5-229aacf5e81e",
+    "event_date": "2026-04-26",
+    "event_type": "market_close",
+    "valuation_per_unit": "26611.248083",
+    "source": "market"
+  },
+  {
+    "id": "6d3cf96e-b1ea-4936-9062-e54bcae7833a",
+    "security_id": "3e75c3b4-664f-a663-7e8f-8095624c69b6",
+    "event_date": "2022-05-30",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.138695",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "060708b9-7925-41ed-851c-78bc40336f17",
+    "security_id": "3e75c3b4-664f-a663-7e8f-8095624c69b6",
+    "event_date": "2023-04-11",
+    "event_type": "series_round",
+    "valuation_per_unit": "3.946474",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "94556e8f-e5bd-4c19-aff3-1123d7bfd509",
+    "security_id": "3e75c3b4-664f-a663-7e8f-8095624c69b6",
+    "event_date": "2024-01-22",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "5.506761",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "1c723b49-7a7a-4ed7-98f4-b78e4e43ecf7",
+    "security_id": "3e75c3b4-664f-a663-7e8f-8095624c69b6",
+    "event_date": "2024-04-22",
+    "event_type": "409a",
+    "valuation_per_unit": "5.355532",
+    "source": "audit"
+  },
+  {
+    "id": "b19f53f4-4c30-4061-b910-caec5df05f49",
+    "security_id": "dc45d539-c03f-3538-e485-5aa1016b6287",
+    "event_date": "2023-07-26",
+    "event_type": "series_round",
+    "valuation_per_unit": "0.963394",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "314408da-c842-40c2-b8ec-ae905feba6ee",
+    "security_id": "dc45d539-c03f-3538-e485-5aa1016b6287",
+    "event_date": "2024-08-18",
+    "event_type": "series_round",
+    "valuation_per_unit": "2.049225",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "4b6d8fa9-5eb3-477b-b9c3-7c9c1f874de9",
+    "security_id": "dc45d539-c03f-3538-e485-5aa1016b6287",
+    "event_date": "2025-07-02",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "2.518536",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "89a92d63-6f7e-479c-b9ab-88eebdc6cb06",
+    "security_id": "dc45d539-c03f-3538-e485-5aa1016b6287",
+    "event_date": "2025-10-08",
+    "event_type": "409a",
+    "valuation_per_unit": "2.592709",
+    "source": "audit"
+  },
+  {
+    "id": "05eca1b6-25b0-4d7b-bb42-f5668c49cbdf",
+    "security_id": "dc45d539-c03f-3538-e485-5aa1016b6287",
+    "event_date": "2026-06-26",
+    "event_type": "acquisition",
+    "valuation_per_unit": "4.040638",
+    "source": "cap_table",
+    "notes": "Coral AI Holdings acquired"
+  },
+  {
+    "id": "22edc82a-2d95-4f6c-b1ac-9839edaa436e",
+    "security_id": "cdda24ba-2d06-e8cf-3805-f9076cd66193",
+    "event_date": "2023-06-24",
+    "event_type": "series_round",
+    "valuation_per_unit": "0.950123",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "83854320-324a-418c-a1c3-0ffb72b94a49",
+    "security_id": "cdda24ba-2d06-e8cf-3805-f9076cd66193",
+    "event_date": "2024-07-11",
+    "event_type": "series_round",
+    "valuation_per_unit": "3.309469",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "ad808210-f0c3-404c-92ba-ff8b924f7168",
+    "security_id": "cdda24ba-2d06-e8cf-3805-f9076cd66193",
+    "event_date": "2025-07-01",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "4.087350",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "a4c9e549-7ff6-4ffb-8357-111dfdbda273",
+    "security_id": "cdda24ba-2d06-e8cf-3805-f9076cd66193",
+    "event_date": "2025-10-06",
+    "event_type": "409a",
+    "valuation_per_unit": "3.889989",
+    "source": "audit"
+  },
+  {
+    "id": "a3247c16-2bdf-438c-ac10-47b94ee8a236",
+    "security_id": "eadf5085-3fcb-7546-8eb2-25790cdb1ca4",
+    "event_date": "2022-10-10",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.790117",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "ea20fe6e-3a8c-4735-a01d-e66d447c92d4",
+    "security_id": "eadf5085-3fcb-7546-8eb2-25790cdb1ca4",
+    "event_date": "2024-01-23",
+    "event_type": "series_round",
+    "valuation_per_unit": "5.966621",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "2e254bfc-096d-4c9c-aa8e-b101f111ddfa",
+    "security_id": "eadf5085-3fcb-7546-8eb2-25790cdb1ca4",
+    "event_date": "2024-08-08",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "5.741218",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "4c6624a6-06ba-481a-86a1-8f5d567478a8",
+    "security_id": "eadf5085-3fcb-7546-8eb2-25790cdb1ca4",
+    "event_date": "2024-12-01",
+    "event_type": "409a",
+    "valuation_per_unit": "5.245528",
+    "source": "audit"
+  },
+  {
+    "id": "522d9d98-b5d5-44d8-9c9b-b7880ad257ab",
+    "security_id": "eadf5085-3fcb-7546-8eb2-25790cdb1ca4",
+    "event_date": "2025-08-06",
+    "event_type": "ipo",
+    "valuation_per_unit": "10.172622",
+    "source": "market",
+    "notes": "Atlas Quantum Labs IPO"
+  },
+  {
+    "id": "6e5d1cd9-6836-44c0-aca7-7ab528f335bd",
+    "security_id": "aae65fc1-76f2-dbfe-cd29-a36f222282e1",
+    "event_date": "2022-03-27",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.390448",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "4e0a63cf-fdea-4690-ae74-147063eaaea4",
+    "security_id": "aae65fc1-76f2-dbfe-cd29-a36f222282e1",
+    "event_date": "2023-03-06",
+    "event_type": "series_round",
+    "valuation_per_unit": "2.586089",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "b301444b-5863-4f37-b91c-4c5415bfbe2e",
+    "security_id": "aae65fc1-76f2-dbfe-cd29-a36f222282e1",
+    "event_date": "2023-10-16",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "2.738249",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "a893ea93-0330-41bb-88bf-26b44fdf6da0",
+    "security_id": "aae65fc1-76f2-dbfe-cd29-a36f222282e1",
+    "event_date": "2024-03-02",
+    "event_type": "409a",
+    "valuation_per_unit": "2.716959",
+    "source": "audit"
+  },
+  {
+    "id": "086726a8-f2fe-493f-875e-aa62b0f0e290",
+    "security_id": "aae65fc1-76f2-dbfe-cd29-a36f222282e1",
+    "event_date": "2025-02-14",
+    "event_type": "acquisition",
+    "valuation_per_unit": "6.619727",
+    "source": "cap_table",
+    "notes": "Solstice Climate Tech acquired"
+  },
+  {
+    "id": "35eb7d2c-9bac-4f47-aac3-9d24851617bf",
+    "security_id": "e4347d51-c158-1092-f335-cba3513a7052",
+    "event_date": "2022-09-01",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.399923",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "6304b786-8243-4cff-b9c1-179a16f8edfb",
+    "security_id": "e4347d51-c158-1092-f335-cba3513a7052",
+    "event_date": "2024-01-12",
+    "event_type": "series_round",
+    "valuation_per_unit": "2.919395",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "e55cc4b2-f172-4c08-813b-384b4224bfc7",
+    "security_id": "e4347d51-c158-1092-f335-cba3513a7052",
+    "event_date": "2024-10-06",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "3.080480",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "3c23c208-77b9-4cb9-ac5c-15a950bc0e72",
+    "security_id": "e4347d51-c158-1092-f335-cba3513a7052",
+    "event_date": "2025-03-13",
+    "event_type": "409a",
+    "valuation_per_unit": "2.854818",
+    "source": "audit"
+  },
+  {
+    "id": "9cbebbab-c0aa-400b-af76-a3dce9ce9df8",
+    "security_id": "6d3ee1dc-8139-2443-e45b-712eb8225688",
+    "event_date": "2023-08-05",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.752146",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "00f957ee-8a79-49d9-a480-7402e75205df",
+    "security_id": "6d3ee1dc-8139-2443-e45b-712eb8225688",
+    "event_date": "2024-11-07",
+    "event_type": "series_round",
+    "valuation_per_unit": "5.604458",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "64f1c205-3e8b-4b48-b4e7-297e6b4bd85d",
+    "security_id": "6d3ee1dc-8139-2443-e45b-712eb8225688",
+    "event_date": "2025-06-24",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "6.859708",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "5926810c-0447-46ef-afc1-638a6907b856",
+    "security_id": "6d3ee1dc-8139-2443-e45b-712eb8225688",
+    "event_date": "2025-09-24",
+    "event_type": "409a",
+    "valuation_per_unit": "6.977386",
+    "source": "audit"
+  },
+  {
+    "id": "78ec9c67-3f3f-4fa4-b804-8d606e1249bf",
+    "security_id": "dc8aee30-be60-33f7-28be-9288e5af6e39",
+    "event_date": "2022-12-31",
+    "event_type": "series_round",
+    "valuation_per_unit": "0.690225",
+    "source": "cap_table",
+    "notes": "Series A"
+  },
+  {
+    "id": "9b33a4df-9b99-4971-9c42-2fcdb2e359cd",
+    "security_id": "dc8aee30-be60-33f7-28be-9288e5af6e39",
+    "event_date": "2024-04-11",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.982722",
+    "source": "cap_table",
+    "notes": "Series B"
+  },
+  {
+    "id": "1f87fd1b-f769-43cc-8912-03ce30d54545",
+    "security_id": "dc8aee30-be60-33f7-28be-9288e5af6e39",
+    "event_date": "2024-11-15",
+    "event_type": "tender_offer",
+    "valuation_per_unit": "2.145950",
+    "source": "broker_quote",
+    "notes": "Employee tender"
+  },
+  {
+    "id": "16b07f6f-69c5-4469-8890-71dc0be8702f",
+    "security_id": "dc8aee30-be60-33f7-28be-9288e5af6e39",
+    "event_date": "2025-04-02",
+    "event_type": "409a",
+    "valuation_per_unit": "2.006309",
+    "source": "audit"
+  },
+  {
+    "id": "2c48cbff-246a-4d3e-9e4b-17fc1ad042ae",
+    "security_id": "dc8aee30-be60-33f7-28be-9288e5af6e39",
+    "event_date": "2025-11-16",
+    "event_type": "down_round",
+    "valuation_per_unit": "1.032304",
+    "source": "cap_table",
+    "notes": "Series C \u2014 down round"
+  },
+  {
+    "id": "3a8bd01e-90b8-40d0-a529-ad73ff4b8763",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2023-07-26",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "0.998697",
+    "source": "self_reported"
+  },
+  {
+    "id": "0da14f44-6dc2-4480-99da-132edff647c7",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.089472",
+    "source": "self_reported"
+  },
+  {
+    "id": "c7730ef4-75d6-4371-8576-721e222b6c12",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2024-01-22",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.167023",
+    "source": "self_reported"
+  },
+  {
+    "id": "a464c2e4-fabc-44ce-99c4-91201fe878b5",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.226330",
+    "source": "self_reported"
+  },
+  {
+    "id": "b9c08cf8-d299-4c81-8140-4f778ed89f55",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2024-07-20",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.231862",
+    "source": "self_reported"
+  },
+  {
+    "id": "74715398-1d0d-40b3-add7-9f371b5e7d3f",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.238908",
+    "source": "self_reported"
+  },
+  {
+    "id": "aacd64d0-ee77-480f-9376-e35b4de3b1ff",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2025-01-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.240522",
+    "source": "self_reported"
+  },
+  {
+    "id": "2726b497-59d3-4160-ba2e-0149c714329e",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.272328",
+    "source": "self_reported"
+  },
+  {
+    "id": "016d5827-53f2-4514-87af-895c934b9dae",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2025-07-15",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.413379",
+    "source": "self_reported"
+  },
+  {
+    "id": "32f45e56-ac49-4e2c-8765-abc0c173489f",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.527349",
+    "source": "self_reported"
+  },
+  {
+    "id": "51761c16-53f6-477b-a961-f725d028f913",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2026-01-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.568874",
+    "source": "self_reported"
+  },
+  {
+    "id": "d66fd475-b63c-4791-8d10-cb7209b65608",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.734201",
+    "source": "self_reported"
+  },
+  {
+    "id": "dae51286-a21a-4c3a-bd2c-c02993818915",
+    "security_id": "a33dc7af-d701-410d-3f4b-1a70c074718e",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.096408",
+    "source": "self_reported",
+    "notes": "Quarterly distribution"
+  },
+  {
+    "id": "2d503292-1e1c-4d17-a72d-c39148b16184",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2023-07-26",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.035199",
+    "source": "self_reported"
+  },
+  {
+    "id": "26ebff2a-69bf-4cdd-9031-6dae9d8ce988",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.129667",
+    "source": "self_reported"
+  },
+  {
+    "id": "efa61bfb-52c1-4e0c-9996-5b9dada12efb",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2024-01-22",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.233359",
+    "source": "self_reported"
+  },
+  {
+    "id": "53a1207c-3c2a-46fb-b166-773ed48c9f1e",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.228869",
+    "source": "self_reported"
+  },
+  {
+    "id": "156e5ede-b0de-41d2-9638-70b4334e201a",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2024-07-20",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.237917",
+    "source": "self_reported"
+  },
+  {
+    "id": "d0b48d02-c145-4bd6-ad10-687276012730",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.305140",
+    "source": "self_reported"
+  },
+  {
+    "id": "162eb0ae-0b4a-49dc-a870-a1e4b651fe65",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2025-01-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.341107",
+    "source": "self_reported"
+  },
+  {
+    "id": "05aee60c-cb39-40e3-9efd-710f11dbf5cd",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.425641",
+    "source": "self_reported"
+  },
+  {
+    "id": "e1d66a87-d3b9-49fe-82c3-9f1e0efe1a27",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2025-07-15",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.411431",
+    "source": "self_reported"
+  },
+  {
+    "id": "cb172e5f-4bad-4647-9cdb-29cc485f3ec9",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.438905",
+    "source": "self_reported"
+  },
+  {
+    "id": "cacff338-bd88-4e46-a81c-7ff104c29234",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2026-01-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.400233",
+    "source": "self_reported"
+  },
+  {
+    "id": "29b9e127-b108-4a67-93eb-2ea95cb17d59",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.414723",
+    "source": "self_reported"
+  },
+  {
+    "id": "dead5f5c-9429-4db6-9c04-433f77a82eed",
+    "security_id": "709b7d97-464c-04af-3d3f-3799a07295e9",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.247477",
+    "source": "self_reported",
+    "notes": "Quarterly distribution"
+  },
+  {
+    "id": "5d6c09e4-f0a7-4891-b41a-935752dd87d3",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2023-07-26",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.056643",
+    "source": "self_reported"
+  },
+  {
+    "id": "885bca3a-658c-4de6-87d8-abee8bd4893a",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.080004",
+    "source": "self_reported"
+  },
+  {
+    "id": "0627644c-7108-4c75-b64e-bb7621f529d5",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2024-01-22",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.205406",
+    "source": "self_reported"
+  },
+  {
+    "id": "1ebed3a9-32f5-42ba-8d09-0aad6f2b70b6",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.323397",
+    "source": "self_reported"
+  },
+  {
+    "id": "d37e16f0-e585-4e90-81a2-8d63eeb18ad9",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2024-07-20",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.409471",
+    "source": "self_reported"
+  },
+  {
+    "id": "05607496-467a-4cee-9ef8-e1aac069cbe3",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.565065",
+    "source": "self_reported"
+  },
+  {
+    "id": "6727dc62-8c21-4de4-b856-44ede649a40a",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2025-01-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.707555",
+    "source": "self_reported"
+  },
+  {
+    "id": "78d2e75f-98af-4cc9-9378-ef27e1cc5510",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.909567",
+    "source": "self_reported"
+  },
+  {
+    "id": "3a67d0f1-e9ec-4858-9433-77434ba7646b",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2025-07-15",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "2.026655",
+    "source": "self_reported"
+  },
+  {
+    "id": "8a27e2b7-4791-4bea-b3bf-496921ad3104",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "2.233112",
+    "source": "self_reported"
+  },
+  {
+    "id": "39326fdd-a421-4644-8012-2ca254f38dea",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2026-01-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "2.474678",
+    "source": "self_reported"
+  },
+  {
+    "id": "939a234e-8c59-47c3-840b-e8b29b709ab4",
+    "security_id": "51d87c64-55fa-1ab8-458f-1f193c07c574",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "2.713556",
+    "source": "self_reported"
+  },
+  {
+    "id": "aa0df197-c583-49c1-b8a4-c231ddf4222d",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2023-07-26",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.007311",
+    "source": "self_reported"
+  },
+  {
+    "id": "b359dd50-89f8-407e-842a-4a3ad22d4160",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.041598",
+    "source": "self_reported"
+  },
+  {
+    "id": "f663bf08-6756-469c-8462-575193c734df",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2024-01-22",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.151638",
+    "source": "self_reported"
+  },
+  {
+    "id": "1c2ef027-f6e4-467f-ba94-0d91ea75492b",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.268004",
+    "source": "self_reported"
+  },
+  {
+    "id": "ebefa70b-ecb2-47de-b540-45c2b7d451c0",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2024-07-20",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.310219",
+    "source": "self_reported"
+  },
+  {
+    "id": "e4a82e7c-4e50-4cf7-9a54-8674ef0d13af",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.335131",
+    "source": "self_reported"
+  },
+  {
+    "id": "ae11b3d6-f2c6-40dc-a449-ea1a5dab1770",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2025-01-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.359708",
+    "source": "self_reported"
+  },
+  {
+    "id": "5af77c1e-3230-4034-aca1-88bf6a1c339a",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.338522",
+    "source": "self_reported"
+  },
+  {
+    "id": "d0693b4d-4d5e-4d62-b912-0358fbd2786c",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2025-07-15",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.471415",
+    "source": "self_reported"
+  },
+  {
+    "id": "c87014c0-ad43-4a87-a2c2-6a721d35bdfe",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.516629",
+    "source": "self_reported"
+  },
+  {
+    "id": "7ff3c609-843c-4ffa-a4b4-c85775a1118f",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2026-01-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.481322",
+    "source": "self_reported"
+  },
+  {
+    "id": "021ecd0d-e228-4d22-8304-d4e8786192b2",
+    "security_id": "b1a6b1f1-620e-99d3-3b33-f3d8269cd696",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.538629",
+    "source": "self_reported"
+  },
+  {
+    "id": "8454cdec-ca05-4f5a-a27e-bf4b4d7927ed",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2023-07-26",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.048455",
+    "source": "self_reported"
+  },
+  {
+    "id": "332130c6-c49c-4a42-9302-8abc93a57e98",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.017714",
+    "source": "self_reported"
+  },
+  {
+    "id": "0cd715fd-777b-4d01-b6c8-64b486485892",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2024-01-22",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.103511",
+    "source": "self_reported"
+  },
+  {
+    "id": "41a2f0e1-0c50-450b-8ee2-5b0051b4b31f",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.202523",
+    "source": "self_reported"
+  },
+  {
+    "id": "540b3e72-391a-4395-aa9a-e6217aa59a33",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2024-07-20",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.227817",
+    "source": "self_reported"
+  },
+  {
+    "id": "4ca657b0-2a0c-45ee-9e16-4479c26ec355",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.216099",
+    "source": "self_reported"
+  },
+  {
+    "id": "972b61a2-f4d9-46a0-ba62-0619a2eef275",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2025-01-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.272403",
+    "source": "self_reported"
+  },
+  {
+    "id": "ab4dfb2d-7e83-4410-bae8-9c53ad09f354",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.321135",
+    "source": "self_reported"
+  },
+  {
+    "id": "455505e4-9cb4-40d3-ba8e-9a076adf41a0",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2025-07-15",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.466703",
+    "source": "self_reported"
+  },
+  {
+    "id": "d1071d6b-6435-4932-8f58-8f986a137703",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.639617",
+    "source": "self_reported"
+  },
+  {
+    "id": "86eb2d78-2b2a-4a4f-be1f-59c5dfd30b94",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2026-01-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.772321",
+    "source": "self_reported"
+  },
+  {
+    "id": "4a0ffdba-d17f-4a0c-971b-0e022cb683b9",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.881457",
+    "source": "self_reported"
+  },
+  {
+    "id": "cb0f073b-9330-4401-bf65-eda88854addb",
+    "security_id": "54b4a482-6858-6eba-6a34-c85410714d51",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.200551",
+    "source": "self_reported",
+    "notes": "Quarterly distribution"
+  },
+  {
+    "id": "e245b8bc-f2d6-43a4-942b-78e5aac62487",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.095916",
+    "source": "self_reported"
+  },
+  {
+    "id": "0e6450d8-7e0c-4f73-97fe-0385bb706a40",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.136757",
+    "source": "self_reported"
+  },
+  {
+    "id": "3eef2ed4-3471-4a6f-b610-67bbadf0f53f",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.199046",
+    "source": "self_reported"
+  },
+  {
+    "id": "1c233439-3a65-4d0c-a161-79bf62fdbbdf",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.267681",
+    "source": "self_reported"
+  },
+  {
+    "id": "107e0ec6-d28e-4cc4-a6aa-18c65b86668b",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.291011",
+    "source": "self_reported"
+  },
+  {
+    "id": "602babe7-77fc-4640-8d4c-ae979e6f8ec7",
+    "security_id": "6b8e869f-d538-5b0e-34f3-193c0ff0a55c",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.280430",
+    "source": "self_reported"
+  },
+  {
+    "id": "0923b09a-551c-44dd-97e8-ebeb241c8ea2",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.040333",
+    "source": "self_reported"
+  },
+  {
+    "id": "fa1d3329-ce07-4dcd-9a5b-680f8df13ab8",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.127585",
+    "source": "self_reported"
+  },
+  {
+    "id": "32fba1ee-f027-4a22-b164-28ad2f297e01",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.195998",
+    "source": "self_reported"
+  },
+  {
+    "id": "a045045f-8557-4d44-bf5b-4637cdf0d228",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.298783",
+    "source": "self_reported"
+  },
+  {
+    "id": "b7407222-bc58-47b1-812e-3cc5877dbb21",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.409593",
+    "source": "self_reported"
+  },
+  {
+    "id": "70c17d33-c9f8-43c2-80f8-86dead1c2e03",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.462672",
+    "source": "self_reported"
+  },
+  {
+    "id": "d748527d-db48-4183-ad21-0fcc396ef2b4",
+    "security_id": "c3fe0183-e172-b725-db52-ca5805000bc6",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.393833",
+    "source": "self_reported"
+  },
+  {
+    "id": "9a697dee-9225-4e5b-a786-2946f4f260cb",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.058335",
+    "source": "self_reported"
+  },
+  {
+    "id": "09f47067-9461-43a0-a78b-f3af2d62656a",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.153479",
+    "source": "self_reported"
+  },
+  {
+    "id": "6e67fc17-2195-43ac-9bf1-4787a8fa460f",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.152196",
+    "source": "self_reported"
+  },
+  {
+    "id": "d5b426ec-ce93-412d-aa0f-7536722c2005",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.262774",
+    "source": "self_reported"
+  },
+  {
+    "id": "71492248-5bb8-4fdf-bd90-3902a4bb3439",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.279996",
+    "source": "self_reported"
+  },
+  {
+    "id": "918ce37c-416b-448e-a817-f413245d7aec",
+    "security_id": "4c71e0fe-5a0c-dd7c-f157-8470018267c4",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.340918",
+    "source": "self_reported"
+  },
+  {
+    "id": "e1fffda0-f4b8-4974-b734-1a8a31953955",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.094620",
+    "source": "self_reported"
+  },
+  {
+    "id": "c93cb125-1a82-4759-810e-6c465f0c1eb1",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.195935",
+    "source": "self_reported"
+  },
+  {
+    "id": "dd5d8294-9324-4be6-895f-013624486936",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.242916",
+    "source": "self_reported"
+  },
+  {
+    "id": "36e0b194-2073-4d17-84c7-67f0454bf641",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.276524",
+    "source": "self_reported"
+  },
+  {
+    "id": "4640af22-44d5-4fa8-b108-b9bcf5260357",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.331220",
+    "source": "self_reported"
+  },
+  {
+    "id": "eda28655-0094-492e-bdee-4b636095c600",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.370404",
+    "source": "self_reported"
+  },
+  {
+    "id": "020d0bc2-6fd3-4520-8f10-bb57865c59f5",
+    "security_id": "6b44fa8d-d5f2-5073-f414-02b1e4429ebb",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.226334",
+    "source": "self_reported"
+  },
+  {
+    "id": "dc23c389-107a-45a6-bdae-d122b158114e",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.061788",
+    "source": "self_reported"
+  },
+  {
+    "id": "e555e674-fdef-4377-a4ba-1a17fc6c758b",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.060114",
+    "source": "self_reported"
+  },
+  {
+    "id": "4a23139e-1304-40c7-b9e5-f5aa714e4dd4",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.134403",
+    "source": "self_reported"
+  },
+  {
+    "id": "2352eac2-382f-48f9-87c4-d042953eb7b1",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.175765",
+    "source": "self_reported"
+  },
+  {
+    "id": "baa516e6-701a-4bc5-bca4-e181534e0873",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.166595",
+    "source": "self_reported"
+  },
+  {
+    "id": "d3940e32-7709-4621-8551-4d10c66e7ebe",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.167238",
+    "source": "self_reported"
+  },
+  {
+    "id": "34334701-6ca0-4635-b83f-9c33e1b5e978",
+    "security_id": "e5d6f6e6-9a6e-c2f5-ccc4-29038bcf53a1",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.185014",
+    "source": "self_reported"
+  },
+  {
+    "id": "7ec1cb88-5405-47ad-8131-1acffb0ff0af",
+    "security_id": "076e2bba-7c53-08bf-6f92-f25e45df16b6",
+    "event_date": "2023-08-24",
+    "event_type": "series_round",
+    "valuation_per_unit": "4.490683",
+    "source": "cap_table",
+    "notes": "Seed/Pre-seed"
+  },
+  {
+    "id": "7551acb4-adc3-4046-a4e3-79d946691ddc",
+    "security_id": "b963f37f-6781-4c1f-cc53-0e36addc3e13",
+    "event_date": "2024-08-25",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.778390",
+    "source": "cap_table",
+    "notes": "Seed/Pre-seed"
+  },
+  {
+    "id": "43083e72-7421-455b-9fcc-8b33b845a0c0",
+    "security_id": "b963f37f-6781-4c1f-cc53-0e36addc3e13",
+    "event_date": "2025-12-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "2.656746",
+    "source": "self_reported"
+  },
+  {
+    "id": "1fa8d315-38b4-4483-bd8a-8c52eee23d86",
+    "security_id": "06e745f9-88bc-539c-9f4c-3b79fb10987f",
+    "event_date": "2023-06-06",
+    "event_type": "series_round",
+    "valuation_per_unit": "4.925222",
+    "source": "cap_table",
+    "notes": "Seed/Pre-seed"
+  },
+  {
+    "id": "d7b80468-c574-4f23-941a-3c4cb1e6dab6",
+    "security_id": "a48b3dbe-157d-94a1-06f0-28ffa9ba5a27",
+    "event_date": "2024-04-21",
+    "event_type": "series_round",
+    "valuation_per_unit": "0.583909",
+    "source": "cap_table",
+    "notes": "Seed/Pre-seed"
+  },
+  {
+    "id": "4d048852-b721-4b3f-b74f-40347578f7ab",
+    "security_id": "42999aa4-0cdf-742b-2e85-cb217631de9d",
+    "event_date": "2024-06-11",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.958923",
+    "source": "cap_table",
+    "notes": "Seed/Pre-seed"
+  },
+  {
+    "id": "715a7155-e548-435b-a65c-a2666ead3e79",
+    "security_id": "c2dff335-5666-6f9f-53ac-2ab974672cd9",
+    "event_date": "2024-11-19",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.000000",
+    "source": "cap_table",
+    "notes": "SAFE issued at $1 nominal"
+  },
+  {
+    "id": "cdfde824-3f01-48ed-8e9e-8963724ccc25",
+    "security_id": "4094dded-6beb-ac31-d4f8-fd72f3821cfd",
+    "event_date": "2024-09-05",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.000000",
+    "source": "cap_table",
+    "notes": "SAFE issued at $1 nominal"
+  },
+  {
+    "id": "6a28a2ab-88c2-414f-998b-670e840d66cb",
+    "security_id": "0d557b61-8a17-5dfe-bfc0-0dc804f64d86",
+    "event_date": "2025-03-08",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.000000",
+    "source": "cap_table",
+    "notes": "SAFE issued at $1 nominal"
+  },
+  {
+    "id": "a29601bd-6c6a-44a9-a536-7a5653392ecd",
+    "security_id": "a6d964a3-f510-ab53-c7fe-e39f1190f938",
+    "event_date": "2024-12-14",
+    "event_type": "series_round",
+    "valuation_per_unit": "1.000000",
+    "source": "cap_table",
+    "notes": "SAFE issued at $1 nominal"
+  },
+  {
+    "id": "05e0a50a-0ee6-4074-a94c-3a82e7cc8f0d",
+    "security_id": "a6d964a3-f510-ab53-c7fe-e39f1190f938",
+    "event_date": "2025-10-25",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "2.822234",
+    "source": "audit",
+    "notes": "Marked at next round"
+  },
+  {
+    "id": "a2371c0d-81dc-4052-943a-ab32a862319d",
+    "security_id": "9f0fda8d-0537-9ff6-d6d7-b3b833094d35",
+    "event_date": "2024-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.067724",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "27870601-9854-44ce-93ec-953e4677f43b",
+    "security_id": "9f0fda8d-0537-9ff6-d6d7-b3b833094d35",
+    "event_date": "2025-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.116923",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "fb2c2f9b-fe46-46f4-aa50-6e798b241d89",
+    "security_id": "9f0fda8d-0537-9ff6-d6d7-b3b833094d35",
+    "event_date": "2026-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.170868",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "c0d11dc4-3787-428a-b7da-3103d00a44da",
+    "security_id": "90604f62-1d48-a071-ab61-a7b1793b4c32",
+    "event_date": "2024-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.062180",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "6963350b-6c9a-4423-8810-95877c41aae1",
+    "security_id": "90604f62-1d48-a071-ab61-a7b1793b4c32",
+    "event_date": "2025-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.120887",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "774d4015-db84-45b4-9edb-20846bce9e0f",
+    "security_id": "90604f62-1d48-a071-ab61-a7b1793b4c32",
+    "event_date": "2026-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.203799",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "be46ff93-04e2-4a56-a170-cea4d3439efe",
+    "security_id": "2af43ab7-5e6f-ea07-c453-6f1d41992fdf",
+    "event_date": "2024-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.068092",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "74a0d129-6fd0-421e-aa5a-961646ed9b70",
+    "security_id": "2af43ab7-5e6f-ea07-c453-6f1d41992fdf",
+    "event_date": "2025-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.097425",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "aa41f5f8-dc4f-47e9-b30e-6234d787684f",
+    "security_id": "2af43ab7-5e6f-ea07-c453-6f1d41992fdf",
+    "event_date": "2026-04-26",
+    "event_type": "mark_to_market",
+    "valuation_per_unit": "1.182517",
+    "source": "audit",
+    "notes": "Annual valuation"
+  },
+  {
+    "id": "bfdb7e4e-2ce0-4255-be8b-ddb4440e8ebf",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.082893",
+    "source": "self_reported"
+  },
+  {
+    "id": "3004f9a8-a565-4e02-a1b4-edbeeb01d84f",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.111426",
+    "source": "self_reported"
+  },
+  {
+    "id": "41a09f3b-c90d-4de4-a02b-b499f6c034c0",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.220164",
+    "source": "self_reported"
+  },
+  {
+    "id": "4f037af6-d9cc-4ace-85c9-143b0272e79f",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.299565",
+    "source": "self_reported"
+  },
+  {
+    "id": "c8459978-1d82-4cdb-bda7-96077b39e03b",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.320980",
+    "source": "self_reported"
+  },
+  {
+    "id": "7c4e0662-584a-46b4-a82f-b319e69d0bbf",
+    "security_id": "d1bdb8c0-c71d-5e60-1d52-06abb7e6427c",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.354811",
+    "source": "self_reported"
+  },
+  {
+    "id": "c94a26f5-47ba-45c3-9178-f6a95bd9e9a0",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2023-10-24",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.043955",
+    "source": "self_reported"
+  },
+  {
+    "id": "a628e61f-8007-4bc6-ac17-872e4eb6b50a",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2024-04-21",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.119018",
+    "source": "self_reported"
+  },
+  {
+    "id": "37673ca4-119f-4372-80b9-a441f6b57e6c",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2024-10-18",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.200833",
+    "source": "self_reported"
+  },
+  {
+    "id": "7c7fc2e0-acdb-4ba7-b426-2a96f330f02c",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2025-04-16",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.304344",
+    "source": "self_reported"
+  },
+  {
+    "id": "f3927bd2-0f85-4aee-b598-7a6d5c4c1e25",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2025-10-13",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.334467",
+    "source": "self_reported"
+  },
+  {
+    "id": "a9d07263-0778-4998-87bc-38b339a5a52f",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2026-04-11",
+    "event_type": "fund_nav",
+    "valuation_per_unit": "1.466844",
+    "source": "self_reported"
+  },
+  {
+    "id": "4ca7d775-2f5c-4065-868e-61fb25823931",
+    "security_id": "4fdc6e1b-edcb-8cb6-0692-dc639424aed5",
+    "event_date": "2025-09-23",
+    "event_type": "distribution",
+    "valuation_per_unit": "0.267339",
+    "source": "self_reported"
+  }
+]

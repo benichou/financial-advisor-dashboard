@@ -1,0 +1,30 @@
+name: Setup Python + uv
+description: >
+  Standardized Python + uv setup with cached dependency sync. Reused across
+  the lint and test workflows so version bumps happen in exactly one place.
+
+inputs:
+  python-version:
+    description: Python version
+    required: false
+    default: "3.12.11"
+  uv-version:
+    description: uv version
+    required: false
+    default: "0.9.26"
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+
+    - uses: astral-sh/setup-uv@v7
+      with:
+        version: ${{ inputs.uv-version }}
+        enable-cache: true
+
+    - name: uv sync
+      shell: bash
+      run: uv sync --frozen

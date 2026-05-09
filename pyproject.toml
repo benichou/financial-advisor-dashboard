@@ -1,0 +1,69 @@
+[project]
+name = "financial-advisor-dashboard"
+version = "0.1.0"
+description = "Advisor Dashboard backend — data-processing job + API for a firm's advisors, accounts, and securities"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "duckdb>=1.1.0",
+    "structlog>=24.4",
+    "faker>=30.0",
+    "anthropic[bedrock]>=0.40",
+    "jinja2>=3.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.27",
+    "ruff>=0.7",
+    "pyright>=1.1",
+    "pre-commit>=4.0",
+]
+
+[project.scripts]
+advisor-process = "financial_advisor_dashboard.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/financial_advisor_dashboard"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "C4", "SIM", "RUF"]
+ignore = [
+    "E501",   # line length — handled by formatter
+    "RUF001", # ambiguous en-dash in strings — intentional in API docs/prose
+    "RUF002", # ambiguous en-dash in docstrings — intentional
+    "RUF003", # ambiguous en-dash in comments — intentional
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B", "N"]
+"scripts/*" = ["T20"]  # allow print() in scripts
+"src/financial_advisor_dashboard/api/errors.py" = ["N818"]  # XxxNotFound > XxxNotFoundError for readability
+
+[tool.pyright]
+include = ["src", "tests"]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+reportMissingImports = true
+reportUnusedVariable = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-v --tb=short"

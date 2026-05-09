@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual env
+.venv/
+venv/
+.python-version
+
+# uv
+uv.lock.bak
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment
+.env
+
+# DuckDB
+*.db
+*.duckdb
+*.wal
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Personal interview prep notes
+INTERVIEW_PREP.md
+INTERVIEW_PREP_2.md
